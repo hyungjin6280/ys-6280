@@ -275,7 +275,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offs
 }
 .article-cta{margin-top:44px}
 .cta-band h2{font-size:clamp(1.3rem,2.6vw,1.85rem);font-weight:800;color:#fff;letter-spacing:-.03em;line-height:1.32}
+.article .cta-band h2{margin-top:0;padding-top:0;border-top:0}
+.article .cta-band h2::before{display:none}
 .cta-band p{margin-top:8px;color:#b6c8dc;font-size:14.5px;line-height:1.7}
+.article .cta-band p{color:#b6c8dc;font-size:14.5px;line-height:1.7}
 .cta-actions{display:flex;flex-wrap:wrap;gap:10px}
 .cta-actions .btn + .btn{margin-top:0}
 
