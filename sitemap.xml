@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://hyungjin6280.github.io/ys-industry/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://hyungjin6280.github.io/ys-industry/images/og-image.jpg</image:loc>
+      <image:title>와이에스산업 — 양산 금속명판·레이저마킹·UV인쇄·제관 전문</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hyungjin6280.github.io/ys-industry/images/laser-qr-serial.jpg</image:loc>
+      <image:title>QR코드·연번 시리얼 레이저마킹 제작 사례</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hyungjin6280.github.io/ys-industry/images/brass-calligraphy.jpg</image:loc>
+      <image:title>황동(신주) 부식 캘리그라피 현판 제작 사례</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hyungjin6280.github.io/ys-industry/images/scale-fan-indicator.jpg</image:loc>
+      <image:title>SUS 부채꼴 각도 지시기(ANGLE INDICATOR) 제작 사례</image:title>
+    </image:image>
+  </url>
+</urlset>
