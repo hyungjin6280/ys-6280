@@ -380,6 +380,7 @@ dialog.lightbox::backdrop{background:rgba(5,12,22,.78)}
   .series-grid{grid-template-columns:1fr}
   .page-hero .hero-actions .btn{flex:1 1 100%}
   .lightbox-caption{padding:14px 16px 18px}
+  .page-hero .meta{font-size:12.5px;gap:4px 10px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
