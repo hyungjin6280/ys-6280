@@ -23,4 +23,76 @@
       <image:title>SUS 부채꼴 각도 지시기(ANGLE INDICATOR) 제작 사례</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://hyungjin6280.github.io/ys-6280/portfolio/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://hyungjin6280.github.io/ys-6280/portfolio/images/01/01-ship-spec-anchor-windlass.jpg</image:loc>
+      <image:title>스텐 부식명판 제작 사례 — 선박 ANCHOR WINDLASS 사양명판</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hyungjin6280.github.io/ys-6280/portfolio/images/02/01-qr-mold-asset.jpg</image:loc>
+      <image:title>UV인쇄명판 제작 사례 — QR코드 금형 자산관리 명판</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hyungjin6280.github.io/ys-6280/portfolio/images/04/01-copper-guinness-plaque.jpg</image:loc>
+      <image:title>황동·적동 에칭 제작 사례 — 적동 기념·기록 안내판</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hyungjin6280.github.io/ys-6280/portfolio/images/05/01-fan-angle-red-needle.jpg</image:loc>
+      <image:title>각도판·눈금판 제작 사례 — 부채꼴 각도 지시기</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hyungjin6280.github.io/ys-6280/portfolio/01-sus-etching.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://hyungjin6280.github.io/ys-6280/portfolio/images/01/01-ship-spec-anchor-windlass.jpg</image:loc>
+      <image:title>선박 ANCHOR WINDLASS 사양명판 — 스텐 부식명판</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hyungjin6280.github.io/ys-6280/portfolio/02-uv-printing.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://hyungjin6280.github.io/ys-6280/portfolio/images/02/01-qr-mold-asset.jpg</image:loc>
+      <image:title>QR코드 금형 자산관리 명판 — UV인쇄명판</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hyungjin6280.github.io/ys-6280/portfolio/03-laser-marking.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://hyungjin6280.github.io/ys-6280/portfolio/images/03/04-plant-tag-wire-set.jpg</image:loc>
+      <image:title>플랜트 TAG PLATE와 와이어·슬리브 세트 — 레이저마킹·각인</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hyungjin6280.github.io/ys-6280/portfolio/04-brass-copper-etching.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://hyungjin6280.github.io/ys-6280/portfolio/images/04/01-copper-guinness-plaque.jpg</image:loc>
+      <image:title>적동 기념·기록 안내판 — 황동·적동 에칭</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hyungjin6280.github.io/ys-6280/portfolio/05-scale-angle-plate.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://hyungjin6280.github.io/ys-6280/portfolio/images/05/01-fan-angle-red-needle.jpg</image:loc>
+      <image:title>부채꼴 각도 지시기와 레드 바늘 세트 — 각도판·눈금판</image:title>
+    </image:image>
+  </url>
 </urlset>

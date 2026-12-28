@@ -506,6 +506,21 @@
   .gallery-body p{font-size:13.5px;color:var(--slate-600);line-height:1.62}
   .gallery-note{margin-top:16px;font-size:13px;color:var(--slate-500)}
   .gallery-count{font-size:13px;color:var(--slate-500);font-weight:600}
+  .section-head.gallery-head{max-width:none}
+  .section-head.gallery-head > div{max-width:800px}
+  .gallery-head-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .series-links-title{margin-top:44px;font-size:19px;font-weight:800;letter-spacing:-.02em;color:var(--navy-900)}
+  .series-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:16px}
+  .series-links .series-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--slate-200);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 2px 10px rgba(11,28,51,.03);transition:box-shadow .18s ease,border-color .18s ease,transform .18s ease}
+  .series-links .series-card:hover{box-shadow:var(--shadow);border-color:#b9cbe0;transform:translateY(-2px)}
+  .series-links .series-thumb{position:relative;display:block;aspect-ratio:4/3;background:#e9eef4;overflow:hidden}
+  .series-links .series-thumb img{width:100%;height:100%;object-fit:cover;object-position:center 32%;transition:transform .3s ease}
+  .series-links .series-card:hover .series-thumb img{transform:scale(1.03)}
+  .series-links .count-badge{position:absolute;right:8px;bottom:8px;background:rgba(11,28,51,.84);color:#fff;font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:999px}
+  .series-links .series-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:4px}
+  .series-links .gallery-tag{font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--steel);text-transform:uppercase}
+  .series-links .series-body strong{font-size:14.5px;font-weight:800;letter-spacing:-.02em;color:var(--navy-900);line-height:1.42}
+  .series-links .series-more{font-size:12.5px;font-weight:700;color:var(--steel);margin-top:2px}
 
   /* Lightbox */
   dialog.lightbox{
@@ -934,7 +949,10 @@
           <h2 id="portfolio-title">제작 사례 — 현장에서 쓰이는 실제 납품 컷</h2>
           <p>직접 제작·납품한 레이저마킹, 부식·현판, 각도판·눈금판 사례입니다. 사진 속 제품처럼 도면·용도에 맞춰 소재와 가공 방식을 정하고, 후가공과 부속까지 함께 준비합니다.</p>
         </div>
-        <p class="gallery-count" id="gallery-count" aria-live="polite">전체 8건</p>
+        <div class="gallery-head-actions">
+          <p class="gallery-count" id="gallery-count" aria-live="polite">전체 8건</p>
+          <a class="btn btn-primary btn-sm" href="portfolio/index.html">제작 사례 전체 보기 (5편 · 47장)</a>
+        </div>
       </div>
 
       <div class="filters" role="group" aria-label="제작 사례 분류">
@@ -1042,6 +1060,66 @@
         </article>
       </div>
       <p class="gallery-note">※ 사진은 실제 제작 사례에서 배경을 정리한 컷입니다. 고객사 정보 보호를 위해 일부 문자·번호는 가려 두었습니다.</p>
+
+      <h3 class="series-links-title">제작 사례 시리즈 5편 · 47장 — 카테고리별로 모아 보기</h3>
+      <div class="series-links" aria-label="제작 사례 시리즈 5편 바로가기">
+        <a class="series-card" href="portfolio/01-sus-etching.html">
+          <div class="series-thumb">
+            <img src="portfolio/images/thumbs/01.jpg" alt="스텐 부식명판 제작 사례 대표 사진 — 선박 ANCHOR WINDLASS 사양명판" width="540" height="720" loading="lazy">
+            <span class="count-badge">사진 8장</span>
+          </div>
+          <div class="series-body">
+            <span class="gallery-tag">스텐 부식</span>
+            <strong>스텐 부식명판 — 선박·금형·관공서 음각</strong>
+            <span class="series-more">사례 보기 →</span>
+          </div>
+        </a>
+        <a class="series-card" href="portfolio/02-uv-printing.html">
+          <div class="series-thumb">
+            <img src="portfolio/images/thumbs/02.jpg" alt="UV인쇄 명판 제작 사례 대표 사진 — QR코드 금형 자산관리 명판" width="540" height="720" loading="lazy">
+            <span class="count-badge">사진 9장</span>
+          </div>
+          <div class="series-body">
+            <span class="gallery-tag">UV인쇄</span>
+            <strong>UV인쇄 명판 — QR·바코드 연번·컬러 로고</strong>
+            <span class="series-more">사례 보기 →</span>
+          </div>
+        </a>
+        <a class="series-card" href="portfolio/03-laser-marking.html">
+          <div class="series-thumb">
+            <img src="portfolio/images/thumbs/03.jpg" alt="레이저마킹 제작 사례 대표 사진 — 플랜트 TAG PLATE와 와이어 세트" width="540" height="720" loading="lazy">
+            <span class="count-badge">사진 7장</span>
+          </div>
+          <div class="series-body">
+            <span class="gallery-tag">레이저마킹</span>
+            <strong>레이저마킹·각인 — 부품·QR 연번·TAG PLATE</strong>
+            <span class="series-more">사례 보기 →</span>
+          </div>
+        </a>
+        <a class="series-card" href="portfolio/04-brass-copper-etching.html">
+          <div class="series-thumb">
+            <img src="portfolio/images/thumbs/04.jpg" alt="황동·적동 에칭 제작 사례 대표 사진 — 적동 기네스 기념 안내판" width="720" height="540" loading="lazy">
+            <span class="count-badge">사진 10장</span>
+          </div>
+          <div class="series-body">
+            <span class="gallery-tag">황동·적동</span>
+            <strong>황동·적동 에칭 — 현판·기념패·반전 동판</strong>
+            <span class="series-more">사례 보기 →</span>
+          </div>
+        </a>
+        <a class="series-card" href="portfolio/05-scale-angle-plate.html">
+          <div class="series-thumb">
+            <img src="portfolio/images/thumbs/05.jpg" alt="각도판·눈금판 제작 사례 대표 사진 — 부채꼴 각도 지시기와 레드 바늘" width="540" height="720" loading="lazy">
+            <span class="count-badge">사진 13장</span>
+          </div>
+          <div class="series-body">
+            <span class="gallery-tag">각도·눈금판</span>
+            <strong>각도판·눈금판 — ANGLE INDICATOR·개도판</strong>
+            <span class="series-more">사례 보기 →</span>
+          </div>
+        </a>
+      </div>
+      <p class="gallery-note" style="margin-top:14px">카테고리별 원고와 사진 전체는 <a href="portfolio/index.html" style="color:var(--steel);font-weight:700">제작 사례 포트폴리오 (5편 · 47장)</a>에서 한눈에 볼 수 있습니다.</p>
     </div>
   </section>
 
