@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hyungjin6280.github.io/ys-industry/sitemap.xml
+Sitemap: https://hyungjin6280.github.io/ys-6280-/sitemap.xml
